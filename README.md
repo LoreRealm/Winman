@@ -1,5 +1,6 @@
 # WinMan
-
+![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white)
+   ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 A Windows manual page like linux's `man` command. Built with Rust.
 
 ## Features
@@ -56,7 +57,24 @@ target\release\winman.exe
 After installation, you can run WinMan from any command prompt or PowerShell window:
 
 ```powershell
-winman [command] [options]
+USAGE
+winman [command]
+
+Display PowerShell command documentation in man page format.
+Currently loaded: 714 commands
+
+OPTIONS
+-h, --help         Display this help message
+-v, --version      Display the version number
+
+EXAMPLES
+winman Get-Process
+winman Get-Service
+winman Start-Process
+
+NOTES
+winman queries PowerShell's Get-Help to retrieve full documentation.
+This may take a moment for the first query.
 ```
 
 ## Project Structure
@@ -107,9 +125,13 @@ For a clean build:
 ```
 
 ## Contributing
-
-Contributions are welcome! I am new to github so please be patient, and submit a Pull Request when you're ready. I have a GPL 3 License. Do redistribute your changes under a closed source project.
-
+    Contributions are welcome! Please feel free to submit a Pull Request.
+    
+    1. Fork the repository
+    2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
+    3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
+    4. Push to the branch (`git push origin feature/AmazingFeature`)
+    5. Open a Pull Request
 ## License
 
 This project is licensed under the GNU General Public License v3.0 - see the [LICENSE](LICENSE) file for details.
