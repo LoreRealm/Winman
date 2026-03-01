@@ -1,0 +1,2858 @@
+[
+    {
+        "Name":  "Add-AppProvisionedSharedPackageContainer",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Add-AppSharedPackageContainer",
+        "Description":  "Add-AppSharedPackageContainer [-Path] \u003cstring\u003e [-ForceApplicationShutdown] [-Merge] [-RequirePackagesPresent] [-Force] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Add-AppvClientConnectionGroup",
+        "Description":  "Add-AppvClientConnectionGroup [-Path] \u003cstring\u003e [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Add-AppvClientPackage",
+        "Description":  "Add-AppvClientPackage [-Path] \u003cstring\u003e [[-DynamicDeploymentConfiguration] \u003cstring\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Add-AppvPublishingServer",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Add-AppxPackage",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Add-AppxProvisionedPackage",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Add-AppxVolume",
+        "Description":  "Add-AppxVolume [-Path] \u003cstring[]\u003e [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Add-BitsFile",
+        "Description":  "Add-BitsFile [-BitsJob] \u003cBitsJob[]\u003e [-Source] \u003cstring[]\u003e [[-Destination] \u003cstring[]\u003e] [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Add-CertificateEnrollmentPolicyServer",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Add-Computer",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Add-Content",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Add-History",
+        "Description":  "Add-History [[-InputObject] \u003cpsobject[]\u003e] [-Passthru] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Add-JobTrigger",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Add-KdsRootKey",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Add-LocalGroupMember",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Add-Member",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Add-PSSnapin",
+        "Description":  "Add-PSSnapin [-Name] \u003cstring[]\u003e [-PassThru] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Add-SignerRule",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Add-Type",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Add-WindowsCapability",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Add-WindowsDriver",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Add-WindowsImage",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Add-WindowsPackage",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Checkpoint-Computer",
+        "Description":  "Checkpoint-Computer [-Description] \u003cstring\u003e [[-RestorePointType] \u003cstring\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Clear-Content",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Clear-EventLog",
+        "Description":  "Clear-EventLog [-LogName] \u003cstring[]\u003e [[-ComputerName] \u003cstring[]\u003e] [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Clear-History",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Clear-Item",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Clear-ItemProperty",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Clear-KdsCache",
+        "Description":  "Clear-KdsCache [-CacheOwnerSid \u003cstring\u003e] [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Clear-Recyclebin",
+        "Description":  "Clear-RecycleBin [[-DriveLetter] \u003cstring[]\u003e] [-Force] [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Clear-ReFSDedupSchedule",
+        "Description":  "Clear-ReFSDedupSchedule [-Volume] \u003cstring\u003e [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Clear-ReFSDedupScrubSchedule",
+        "Description":  "Clear-ReFSDedupScrubSchedule [-Volume] \u003cstring\u003e [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Clear-Tpm",
+        "Description":  "Clear-Tpm [[-OwnerAuthorization] \u003cstring\u003e] [-UsePPI] [\u003cCommonParameters\u003e] Clear-Tpm -File \u003cstring\u003e [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Clear-UevAppxPackage",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Clear-UevConfiguration",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Clear-Variable",
+        "Description":  "Clear-Variable [-Name] \u003cstring[]\u003e [-Include \u003cstring[]\u003e] [-Exclude \u003cstring[]\u003e] [-Force] [-PassThru] [-Scope \u003cstring\u003e] [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Clear-WindowsCorruptMountPoint",
+        "Description":  "Clear-WindowsCorruptMountPoint [-LogPath \u003cstring\u003e] [-ScratchDirectory \u003cstring\u003e] [-LogLevel \u003cLogLevel\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Compare-Object",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Complete-BitsTransfer",
+        "Description":  "Complete-BitsTransfer [-BitsJob] \u003cBitsJob[]\u003e [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Complete-DtcDiagnosticTransaction",
+        "Description":  "Complete-DtcDiagnosticTransaction [-Transaction] \u003cDtcDiagnosticTransaction\u003e [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Complete-Transaction",
+        "Description":  "Complete-Transaction [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Confirm-SecureBootUEFI",
+        "Description":  "Confirm-SecureBootUEFI [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Connect-PSSession",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Connect-WSMan",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "ConvertFrom-CIPolicy",
+        "Description":  "ConvertFrom-CIPolicy [-XmlFilePath] \u003cstring\u003e [-BinaryFilePath] \u003cstring\u003e [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "ConvertFrom-Csv",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "ConvertFrom-Json",
+        "Description":  "ConvertFrom-Json [-InputObject] \u003cstring\u003e [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "ConvertFrom-SecureString",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "ConvertFrom-String",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "ConvertFrom-StringData",
+        "Description":  "ConvertFrom-StringData [-StringData] \u003cstring\u003e [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Convert-Path",
+        "Description":  "Convert-Path [-Path] \u003cstring[]\u003e [-UseTransaction] [\u003cCommonParameters\u003e] Convert-Path -LiteralPath \u003cstring[]\u003e [-UseTransaction] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Convert-String",
+        "Description":  "Convert-String -InputObject \u003cstring\u003e [-Example \u003cList[psobject]\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "ConvertTo-Csv",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "ConvertTo-Html",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "ConvertTo-Json",
+        "Description":  "ConvertTo-Json [-InputObject] \u003cObject\u003e [-Depth \u003cint\u003e] [-Compress] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "ConvertTo-ProcessMitigationPolicy",
+        "Description":  "Converts an EMET policy file or pinning rule file to a new Windows 10 format."
+    },
+    {
+        "Name":  "ConvertTo-SecureString",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "ConvertTo-TpmOwnerAuth",
+        "Description":  "ConvertTo-TpmOwnerAuth [-PassPhrase] \u003cstring\u003e [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "ConvertTo-Xml",
+        "Description":  "ConvertTo-Xml [-InputObject] \u003cpsobject\u003e [-Depth \u003cint\u003e] [-NoTypeInformation] [-As \u003cstring\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Copy-BcdEntry",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Copy-Item",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Copy-ItemProperty",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Copy-UserInternationalSettingsToSystem",
+        "Description":  "Copy-UserInternationalSettingsToSystem [-NewUser] \u003cbool\u003e [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Debug-Job",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Debug-Process",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Debug-Runspace",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Disable-AppBackgroundTaskDiagnosticLog",
+        "Description":  "Disable-AppBackgroundTaskDiagnosticLog [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Disable-Appv",
+        "Description":  "Disable-Appv [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Disable-AppvClientConnectionGroup",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Disable-BcdElementBootDebug",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Disable-BcdElementBootEms",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Disable-BcdElementDebug",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Disable-BcdElementEms",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Disable-BcdElementEventLogging",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Disable-BcdElementHypervisorDebug",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Disable-ComputerRestore",
+        "Description":  "Disable-ComputerRestore [-Drive] \u003cstring[]\u003e [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Disable-JobTrigger",
+        "Description":  "Disable-JobTrigger [-InputObject] \u003cScheduledJobTrigger[]\u003e [-PassThru] [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Disable-LocalUser",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Disable-PSBreakpoint",
+        "Description":  "Disable-PSBreakpoint [-Breakpoint] \u003cBreakpoint[]\u003e [-PassThru] [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e] Disable-PSBreakpoint [-Id] \u003cint[]\u003e [-PassThru] [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Disable-PSRemoting",
+        "Description":  "Disable-PSRemoting [-Force] [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Disable-PSSessionConfiguration",
+        "Description":  "Disable-PSSessionConfiguration [[-Name] \u003cstring[]\u003e] [-Force] [-NoServiceRestart] [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Disable-ReFSDedup",
+        "Description":  "Disable-ReFSDedup [-Volume] \u003cstring\u003e [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Disable-RunspaceDebug",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Disable-ScheduledJob",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Disable-TlsCipherSuite",
+        "Description":  "Disable-TlsCipherSuite [-Name] \u003cstring\u003e [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Disable-TlsEccCurve",
+        "Description":  "Disable-TlsEccCurve [-Name] \u003cstring\u003e [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Disable-TlsSessionTicketKey",
+        "Description":  "Disable-TlsSessionTicketKey [-ServiceAccountName] \u003cNTAccount\u003e [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Disable-TpmAutoProvisioning",
+        "Description":  "Disable-TpmAutoProvisioning [-OnlyForNextRestart] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Disable-Uev",
+        "Description":  "Disable-Uev [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Disable-UevAppxPackage",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Disable-UevTemplate",
+        "Description":  "Disable-UevTemplate [-ID] \u003cstring\u003e [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Disable-WindowsErrorReporting",
+        "Description":  "Disable-WindowsErrorReporting [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Disable-WindowsOptionalFeature",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Disable-WSManCredSSP",
+        "Description":  "Disable-WSManCredSSP [-Role] \u003cstring\u003e [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Disconnect-PSSession",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Disconnect-WSMan",
+        "Description":  "Disconnect-WSMan [[-ComputerName] \u003cstring\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Dismount-AppxVolume",
+        "Description":  "Dismount-AppxVolume [-Volume] \u003cAppxVolume[]\u003e [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Dismount-WindowsImage",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Edit-CIPolicyRule",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Enable-AppBackgroundTaskDiagnosticLog",
+        "Description":  "Enable-AppBackgroundTaskDiagnosticLog [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Enable-Appv",
+        "Description":  "Enable-Appv [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Enable-AppvClientConnectionGroup",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Enable-BcdElementBootDebug",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Enable-BcdElementBootEms",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Enable-BcdElementDebug",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Enable-BcdElementEms",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Enable-BcdElementEventLogging",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Enable-BcdElementHypervisorDebug",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Enable-ComputerRestore",
+        "Description":  "Enable-ComputerRestore [-Drive] \u003cstring[]\u003e [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Enable-JobTrigger",
+        "Description":  "Enable-JobTrigger [-InputObject] \u003cScheduledJobTrigger[]\u003e [-PassThru] [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Enable-LocalUser",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Enable-PSBreakpoint",
+        "Description":  "Enable-PSBreakpoint [-Id] \u003cint[]\u003e [-PassThru] [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e] Enable-PSBreakpoint [-Breakpoint] \u003cBreakpoint[]\u003e [-PassThru] [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Enable-PSRemoting",
+        "Description":  "Enable-PSRemoting [-Force] [-SkipNetworkProfileCheck] [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Enable-PSSessionConfiguration",
+        "Description":  "Enable-PSSessionConfiguration [[-Name] \u003cstring[]\u003e] [-Force] [-SecurityDescriptorSddl \u003cstring\u003e] [-SkipNetworkProfileCheck] [-NoServiceRestart] [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Enable-ReFSDedup",
+        "Description":  "Enable-ReFSDedup [-Volume] \u003cstring\u003e [-Type] \u003cDedupVolumeType\u003e [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Enable-RunspaceDebug",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Enable-ScheduledJob",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Enable-TlsCipherSuite",
+        "Description":  "Enable-TlsCipherSuite [-Name] \u003cstring\u003e [[-Position] \u003cuint32\u003e] [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Enable-TlsEccCurve",
+        "Description":  "Enable-TlsEccCurve [-Name] \u003cstring\u003e [[-Position] \u003cuint32\u003e] [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Enable-TlsSessionTicketKey",
+        "Description":  "Enable-TlsSessionTicketKey [-Password] \u003csecurestring\u003e [-Path] \u003cstring\u003e [-ServiceAccountName] \u003cNTAccount\u003e [-Force] [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Enable-TpmAutoProvisioning",
+        "Description":  "Enable-TpmAutoProvisioning [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Enable-Uev",
+        "Description":  "Enable-Uev [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Enable-UevAppxPackage",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Enable-UevTemplate",
+        "Description":  "Enable-UevTemplate [-ID] \u003cstring\u003e [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Enable-WindowsErrorReporting",
+        "Description":  "Enable-WindowsErrorReporting [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Enable-WindowsOptionalFeature",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Enable-WSManCredSSP",
+        "Description":  "Enable-WSManCredSSP [-Role] \u003cstring\u003e [[-DelegateComputer] \u003cstring[]\u003e] [-Force] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Enter-PSHostProcess",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Enter-PSSession",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Exit-PSHostProcess",
+        "Description":  "Exit-PSHostProcess [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Exit-PSSession",
+        "Description":  "Exit-PSSession [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Expand-AppvSequencerPackage",
+        "Description":  "Expand-AppvSequencerPackage [-AppvPackagePath] \u003cstring\u003e [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Expand-OsImage",
+        "Description":  "Expand-OsImage -ImagePath \u003cstring\u003e -ApplyPath \u003cstring\u003e [-LogPath \u003cstring\u003e] [-ScratchDirectory \u003cstring\u003e] [-LogLevel \u003cLogLevel\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Expand-WindowsCustomDataImage",
+        "Description":  "Expand-WindowsCustomDataImage -ImagePath \u003cstring\u003e -CustomDataImage \u003cstring\u003e -SingleInstance [-LogPath \u003cstring\u003e] [-ScratchDirectory \u003cstring\u003e] [-LogLevel \u003cLogLevel\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Expand-WindowsImage",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Export-Alias",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Export-BcdStore",
+        "Description":  "Export-BcdStore [-Path] \u003cstring\u003e [-Force] [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Export-BinaryMiLog",
+        "Description":  "Export-BinaryMiLog [-Path] \u003cstring\u003e [-InputObject \u003cciminstance\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Export-Certificate",
+        "Description":  "Export-Certificate -FilePath \u003cstring\u003e -Cert \u003cCertificate\u003e [-Type \u003cCertType\u003e] [-NoClobber] [-Force] [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Export-Clixml",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Export-Console",
+        "Description":  "Export-Console [[-Path] \u003cstring\u003e] [-Force] [-NoClobber] [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Export-Counter",
+        "Description":  "Export-Counter [-Path] \u003cstring\u003e -InputObject \u003cPerformanceCounterSampleSet[]\u003e [-FileFormat \u003cstring\u003e] [-MaxSize \u003cuint32\u003e] [-Force] [-Circular] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Export-Csv",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Export-FormatData",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Export-ModuleMember",
+        "Description":  "Export-ModuleMember [[-Function] \u003cstring[]\u003e] [-Cmdlet \u003cstring[]\u003e] [-Variable \u003cstring[]\u003e] [-Alias \u003cstring[]\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Export-OsImage",
+        "Description":  "Export-OsImage -SrcImagePath \u003cstring\u003e -DestImagePath \u003cstring\u003e [-LogPath \u003cstring\u003e] [-ScratchDirectory \u003cstring\u003e] [-LogLevel \u003cLogLevel\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Export-PfxCertificate",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Export-ProvisioningPackage",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Export-PSSession",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Export-StartLayout",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Export-StartLayoutEdgeAssets",
+        "Description":  "Export-StartLayoutEdgeAssets [-Path] \u003cstring\u003e [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e] Export-StartLayoutEdgeAssets -LiteralPath \u003cstring\u003e [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Export-TlsSessionTicketKey",
+        "Description":  "Export-TlsSessionTicketKey [-Password] \u003csecurestring\u003e [[-Path] \u003cstring\u003e] [-ServiceAccountName] \u003cNTAccount\u003e [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Export-Trace",
+        "Description":  "Export-Trace [-ETLFile] \u003cstring\u003e [-Overwrite] [-LogsDirectoryPath \u003cstring\u003e] [-WprpFile \u003cstring\u003e] [-ConnectedDevice] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Export-UevConfiguration",
+        "Description":  "Export-UevConfiguration [-Path] \u003cstring\u003e [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Export-UevPackage",
+        "Description":  "Export-UevPackage [-Path] \u003cstring[]\u003e [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e] Export-UevPackage -LiteralPath \u003cstring[]\u003e [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Export-WindowsCapabilitySource",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Export-WindowsDriver",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Export-WindowsImage",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Find-LapsADExtendedRights",
+        "Description":  "Find-LapsADExtendedRights -Identity \u003cstring[]\u003e [-Credential \u003cpscredential\u003e] [-Domain \u003cstring\u003e] [-DomainController \u003cstring\u003e] [-IncludeComputers] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Find-Package",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Find-PackageProvider",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "ForEach-Object",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Format-Custom",
+        "Description":  "Format-Custom [[-Property] \u003cObject[]\u003e] [-Depth \u003cint\u003e] [-GroupBy \u003cObject\u003e] [-View \u003cstring\u003e] [-ShowError] [-DisplayError] [-Force] [-Expand \u003cstring\u003e] [-InputObject \u003cpsobject\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Format-List",
+        "Description":  "Format-List [[-Property] \u003cObject[]\u003e] [-GroupBy \u003cObject\u003e] [-View \u003cstring\u003e] [-ShowError] [-DisplayError] [-Force] [-Expand \u003cstring\u003e] [-InputObject \u003cpsobject\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Format-SecureBootUEFI",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Format-Table",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Format-Wide",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Get-Acl",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Get-Alias",
+        "Description":  "Get-Alias [[-Name] \u003cstring[]\u003e] [-Exclude \u003cstring[]\u003e] [-Scope \u003cstring\u003e] [\u003cCommonParameters\u003e] Get-Alias [-Exclude \u003cstring[]\u003e] [-Scope \u003cstring\u003e] [-Definition \u003cstring[]\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-AppLockerFileInformation",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Get-AppLockerPolicy",
+        "Description":  "Get-AppLockerPolicy -Local [-Xml] [\u003cCommonParameters\u003e] Get-AppLockerPolicy -Domain -Ldap \u003cstring\u003e [-Xml] [\u003cCommonParameters\u003e] Get-AppLockerPolicy -Effective [-Xml] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-AppProvisionedSharedPackageContainer",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Get-AppSharedPackageContainer",
+        "Description":  "Get-AppSharedPackageContainer [[-Name] \u003cstring\u003e] [[-Id] \u003cstring\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-AppvClientApplication",
+        "Description":  "Get-AppvClientApplication [[-Name] \u003cstring\u003e] [[-Version] \u003cstring\u003e] [-All] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-AppvClientConfiguration",
+        "Description":  "Get-AppvClientConfiguration [[-Name] \u003cstring\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-AppvClientConnectionGroup",
+        "Description":  "Get-AppvClientConnectionGroup [[-Name] \u003cstring\u003e] [-All] [\u003cCommonParameters\u003e] Get-AppvClientConnectionGroup [-GroupId] \u003cguid\u003e [[-VersionId] \u003cguid\u003e] [-All] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-AppvClientMode",
+        "Description":  "Get-AppvClientMode [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-AppvClientPackage",
+        "Description":  "Get-AppvClientPackage [[-Name] \u003cstring\u003e] [[-Version] \u003cstring\u003e] [-All] [\u003cCommonParameters\u003e] Get-AppvClientPackage [-PackageId] \u003cguid\u003e [[-VersionId] \u003cguid\u003e] [-All] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-AppvPublishingServer",
+        "Description":  "Get-AppvPublishingServer [[-ServerId] \u003cuint32\u003e] [\u003cCommonParameters\u003e] Get-AppvPublishingServer [[-Name] \u003cstring\u003e] [[-URL] \u003cstring\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-AppvStatus",
+        "Description":  "Get-AppvStatus [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-AppxDefaultVolume",
+        "Description":  "Get-AppxDefaultVolume [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-AppxPackage",
+        "Description":  "Get-AppxPackage [[-Name] \u003cstring\u003e] [[-Publisher] \u003cstring\u003e] [-AllUsers] [-PackageTypeFilter \u003cPackageTypes\u003e] [-User \u003cstring\u003e] [-Volume \u003cAppxVolume\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-AppxPackageAutoUpdateSettings",
+        "Description":  "Get-AppxPackageAutoUpdateSettings [[-PackageFamilyName] \u003cstring\u003e] [-ShowUpdateAvailability] [-AllUsers] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-AppxPackageManifest",
+        "Description":  "Get-AppxPackageManifest [-Package] \u003cstring\u003e [[-User] \u003cstring\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-AppxProvisionedPackage",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Get-AppxVolume",
+        "Description":  "Get-AppxVolume [[-Path] \u003cstring\u003e] [\u003cCommonParameters\u003e] Get-AppxVolume -Online [-Path \u003cstring\u003e] [\u003cCommonParameters\u003e] Get-AppxVolume -Offline [-Path \u003cstring\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-AuthenticodeSignature",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Get-BcdEntry",
+        "Description":  "Get-BcdEntry [[-Id] \u003cstring\u003e] [[-Store] \u003cBcdStoreInfo\u003e] [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-BcdEntryDebugSettings",
+        "Description":  "Get-BcdEntryDebugSettings [[-Store] \u003cBcdStoreInfo\u003e] [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-BcdEntryHypervisorSettings",
+        "Description":  "Get-BcdEntryHypervisorSettings [[-Store] \u003cBcdStoreInfo\u003e] [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-BcdStore",
+        "Description":  "Get-BcdStore [[-Path] \u003cstring\u003e] [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-BitsTransfer",
+        "Description":  "Get-BitsTransfer [[-Name] \u003cstring[]\u003e] [-AllUsers] [\u003cCommonParameters\u003e] Get-BitsTransfer [-JobId] \u003cguid[]\u003e [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-Certificate",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Get-CertificateAutoEnrollmentPolicy",
+        "Description":  "Get-CertificateAutoEnrollmentPolicy -Scope \u003cAutoEnrollmentPolicyScope\u003e -context \u003cContext\u003e [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-CertificateEnrollmentPolicyServer",
+        "Description":  "Get-CertificateEnrollmentPolicyServer -Scope \u003cEnrollmentPolicyServerScope\u003e -context \u003cContext\u003e [-Url \u003curi\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-CertificateNotificationTask",
+        "Description":  "Get-CertificateNotificationTask [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-ChildItem",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Get-CimAssociatedInstance",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Get-CimClass",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Get-CimInstance",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Get-CimSession",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Get-CIPolicy",
+        "Description":  "Get-CIPolicy [-FilePath] \u003cstring\u003e [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-CIPolicyIdInfo",
+        "Description":  "Get-CIPolicyIdInfo [-FilePath] \u003cstring\u003e [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-CIPolicyInfo",
+        "Description":  "Get-CIPolicyInfo [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-Clipboard",
+        "Description":  "Get-Clipboard [-Format \u003cClipboardFormat\u003e] [-TextFormatType \u003cTextDataFormat\u003e] [-Raw] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-CmsMessage",
+        "Description":  "Get-CmsMessage [-Content] \u003cstring\u003e [\u003cCommonParameters\u003e] Get-CmsMessage [-Path] \u003cstring\u003e [\u003cCommonParameters\u003e] Get-CmsMessage [-LiteralPath] \u003cstring\u003e [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-Command",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Get-ComputerInfo",
+        "Description":  "Get-ComputerInfo [[-Property] \u003cstring[]\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-ComputerRestorePoint",
+        "Description":  "Get-ComputerRestorePoint [[-RestorePoint] \u003cint[]\u003e] [\u003cCommonParameters\u003e] Get-ComputerRestorePoint -LastStatus [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-Content",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Get-ControlPanelItem",
+        "Description":  "Get-ControlPanelItem [[-Name] \u003cstring[]\u003e] [-Category \u003cstring[]\u003e] [\u003cCommonParameters\u003e] Get-ControlPanelItem -CanonicalName \u003cstring[]\u003e [-Category \u003cstring[]\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-Counter",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Get-Credential",
+        "Description":  "Get-Credential [-Credential] \u003cpscredential\u003e [\u003cCommonParameters\u003e] Get-Credential [[-UserName] \u003cstring\u003e] -Message \u003cstring\u003e [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-Culture",
+        "Description":  "Get-Culture [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-DAPolicyChange",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Get-Date",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Get-DeliveryOptimizationLog",
+        "Description":  "Get-DeliveryOptimizationLog [[-Path] \u003cstring[]\u003e] [-LevelFilter \u003cuint32\u003e] [-Provider \u003cProviderType\u003e] [-Flush] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-DeliveryOptimizationLogAnalysis",
+        "Description":  "Get-DeliveryOptimizationLogAnalysis [[-Path] \u003cstring[]\u003e] [-ListConnections] [-Flush] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-Event",
+        "Description":  "Get-Event [[-SourceIdentifier] \u003cstring\u003e] [\u003cCommonParameters\u003e] Get-Event [-EventIdentifier] \u003cint\u003e [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-EventLog",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Get-EventSubscriber",
+        "Description":  "Get-EventSubscriber [[-SourceIdentifier] \u003cstring\u003e] [-Force] [\u003cCommonParameters\u003e] Get-EventSubscriber [-SubscriptionId] \u003cint\u003e [-Force] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-ExecutionPolicy",
+        "Description":  "Get-ExecutionPolicy [[-Scope] \u003cExecutionPolicyScope\u003e] [-List] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-FormatData",
+        "Description":  "Get-FormatData [[-TypeName] \u003cstring[]\u003e] [-PowerShellVersion \u003cversion\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-Help",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Get-History",
+        "Description":  "Get-History [[-Id] \u003clong[]\u003e] [[-Count] \u003cint\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-Host",
+        "Description":  "Get-Host [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-HotFix",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Get-InstalledLanguage",
+        "Description":  "Get-InstalledLanguage [[-Language] \u003cstring\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-Item",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Get-ItemProperty",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Get-ItemPropertyValue",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Get-Job",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Get-JobTrigger",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Get-KdsConfiguration",
+        "Description":  "Get-KdsConfiguration [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-KdsRootKey",
+        "Description":  "Get-KdsRootKey [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-LapsADPassword",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Get-LocalGroup",
+        "Description":  "Get-LocalGroup [[-Name] \u003cstring[]\u003e] [\u003cCommonParameters\u003e] Get-LocalGroup [[-SID] \u003cSecurityIdentifier[]\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-LocalGroupMember",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Get-LocalUser",
+        "Description":  "Get-LocalUser [[-Name] \u003cstring[]\u003e] [\u003cCommonParameters\u003e] Get-LocalUser [[-SID] \u003cSecurityIdentifier[]\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-Location",
+        "Description":  "Get-Location [-PSProvider \u003cstring[]\u003e] [-PSDrive \u003cstring[]\u003e] [-UseTransaction] [\u003cCommonParameters\u003e] Get-Location [-Stack] [-StackName \u003cstring[]\u003e] [-UseTransaction] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-Member",
+        "Description":  "Get-Member [[-Name] \u003cstring[]\u003e] [-InputObject \u003cpsobject\u003e] [-MemberType \u003cPSMemberTypes\u003e] [-View \u003cPSMemberViewTypes\u003e] [-Static] [-Force] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-Module",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Get-NonRemovableAppsPolicy",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Get-OSConfiguration",
+        "Description":  "Get-OSConfiguration [[-SourceId] \u003cstring\u003e] [[-FriendlyName] \u003cstring\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-OsConfigurationDocument",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Get-OsConfigurationDocumentContent",
+        "Description":  "Get-OsConfigurationDocumentContent [-Id] \u003cstring\u003e [[-SourceId] \u003cstring\u003e] [[-FriendlyName] \u003cstring\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-OsConfigurationDocumentResult",
+        "Description":  "Get-OsConfigurationDocumentResult [-Id] \u003cstring\u003e [[-SourceId] \u003cstring\u003e] [[-FriendlyName] \u003cstring\u003e] [[-VerboseOption] \u003cstring\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-OsConfigurationProperty",
+        "Description":  "Get-OsConfigurationProperty [-Name] \u003cstring\u003e [[-SourceId] \u003cstring\u003e] [[-FriendlyName] \u003cstring\u003e] [[-Id] \u003cstring\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-OSConfigurationScenarioDefinition",
+        "Description":  "Get-OsConfigurationScenarioDefinition [-Name] \u003cstring\u003e [-Version] \u003cstring\u003e [-SchemaVersion] \u003cstring\u003e [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-OSConfigurationScenarioDefinitionInfo",
+        "Description":  "Get-OsConfigurationScenarioDefinitionInfo [[-Name] \u003cstring\u003e] [[-Version] \u003cstring\u003e] [[-SchemaVersion] \u003cstring\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-Package",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Get-PackageProvider",
+        "Description":  "Get-PackageProvider [[-Name] \u003cstring[]\u003e] [-ListAvailable] [-Force] [-ForceBootstrap] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-PackageSource",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Get-PfxCertificate",
+        "Description":  "Get-PfxCertificate [-FilePath] \u003cstring[]\u003e [\u003cCommonParameters\u003e] Get-PfxCertificate -LiteralPath \u003cstring[]\u003e [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-PfxData",
+        "Description":  "Get-PfxData [-FilePath] \u003cstring\u003e [-Password \u003csecurestring\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-PmemDedicatedMemory",
+        "Description":  "Get-PmemDedicatedMemory [\u003cCommonParameters\u003e] Get-PmemDedicatedMemory [[-DeviceNumber] \u003cuint32[]\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-PmemDisk",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Get-PmemPhysicalDevice",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Get-PmemUnusedRegion",
+        "Description":  "Get-PmemUnusedRegion [[-RegionId] \u003cuint32[]\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-Process",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Get-ProcessMitigation",
+        "Description":  "Gets all process mitigation settings either by process name (either running or from -Registry), or by process ID. Can also save all settings to an XML file."
+    },
+    {
+        "Name":  "Get-ProvisioningPackage",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Get-PSBreakpoint",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Get-PSCallStack",
+        "Description":  "Get-PSCallStack [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-PSDrive",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Get-PSHostProcessInfo",
+        "Description":  "Get-PSHostProcessInfo [[-Name] \u003cstring[]\u003e] [\u003cCommonParameters\u003e] Get-PSHostProcessInfo [-Process] \u003cProcess[]\u003e [\u003cCommonParameters\u003e] Get-PSHostProcessInfo [-Id] \u003cint[]\u003e [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-PSProvider",
+        "Description":  "Get-PSProvider [[-PSProvider] \u003cstring[]\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-PSReadLineKeyHandler",
+        "Description":  "Get-PSReadLineKeyHandler [-Bound] [-Unbound] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-PSReadLineOption",
+        "Description":  "Get-PSReadLineOption [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-PSSession",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Get-PSSessionCapability",
+        "Description":  "Get-PSSessionCapability [-ConfigurationName] \u003cstring\u003e [-Username] \u003cstring\u003e [-Full] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-PSSessionConfiguration",
+        "Description":  "Get-PSSessionConfiguration [[-Name] \u003cstring[]\u003e] [-Force] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-PSSnapin",
+        "Description":  "Get-PSSnapin [[-Name] \u003cstring[]\u003e] [-Registered] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-Random",
+        "Description":  "Get-Random [[-Maximum] \u003cObject\u003e] [-SetSeed \u003cint\u003e] [-Minimum \u003cObject\u003e] [\u003cCommonParameters\u003e] Get-Random [-InputObject] \u003cObject[]\u003e [-SetSeed \u003cint\u003e] [-Count \u003cint\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-ReFSDedupSchedule",
+        "Description":  "Get-ReFSDedupSchedule [-Volume] \u003cstring\u003e [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-ReFSDedupScrubSchedule",
+        "Description":  "Get-ReFSDedupScrubSchedule [-Volume] \u003cstring\u003e [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-ReFSDedupStatus",
+        "Description":  "Get-ReFSDedupStatus [-Volume] \u003cstring\u003e [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-Runspace",
+        "Description":  "Get-Runspace [[-Name] \u003cstring[]\u003e] [\u003cCommonParameters\u003e] Get-Runspace [-Id] \u003cint[]\u003e [\u003cCommonParameters\u003e] Get-Runspace [-InstanceId] \u003cguid[]\u003e [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-RunspaceDebug",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Get-ScheduledJob",
+        "Description":  "Get-ScheduledJob [[-Id] \u003cint[]\u003e] [\u003cCommonParameters\u003e] Get-ScheduledJob [-Name] \u003cstring[]\u003e [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-ScheduledJobOption",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Get-SecureBootPolicy",
+        "Description":  "Get-SecureBootPolicy [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-SecureBootSVN",
+        "Description":  "Get-SecureBootSVN [-BootManagerPath \u003cstring\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-SecureBootUEFI",
+        "Description":  "Get-SecureBootUEFI [-Name] \u003cstring\u003e [-OutputFilePath \u003cstring\u003e] [-Decoded] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-Service",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Get-SystemDriver",
+        "Description":  "Get-SystemDriver [-Audit] [-ScanPath \u003cstring\u003e] [-UserPEs] [-NoScript] [-NoShadowCopy] [-OmitPaths \u003cstring[]\u003e] [-PathToCatroot \u003cstring\u003e] [-ScriptFileNames] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-SystemPreferredUILanguage",
+        "Description":  "Get-SystemPreferredUILanguage [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-TimeZone",
+        "Description":  "Get-TimeZone [[-Name] \u003cstring[]\u003e] [\u003cCommonParameters\u003e] Get-TimeZone -Id \u003cstring[]\u003e [\u003cCommonParameters\u003e] Get-TimeZone -ListAvailable [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-TlsCipherSuite",
+        "Description":  "Get-TlsCipherSuite [[-Name] \u003cstring\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-TlsEccCurve",
+        "Description":  "Get-TlsEccCurve [[-Name] \u003cstring\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-Tpm",
+        "Description":  "Get-Tpm [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-TpmEndorsementKeyInfo",
+        "Description":  "Get-TpmEndorsementKeyInfo [[-HashAlgorithm] \u003cstring\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-TpmSupportedFeature",
+        "Description":  "Get-TpmSupportedFeature [[-FeatureList] \u003cStringCollection\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-TraceSource",
+        "Description":  "Get-TraceSource [[-Name] \u003cstring[]\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-Transaction",
+        "Description":  "Get-Transaction [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-TroubleshootingPack",
+        "Description":  "Get-TroubleshootingPack [-Path] \u003cstring\u003e [-AnswerFile \u003cstring\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-TrustedProvisioningCertificate",
+        "Description":  "Get-TrustedProvisioningCertificate [[-Thumbprint] \u003cstring\u003e] [-LogsDirectoryPath \u003cstring\u003e] [-WprpFile \u003cstring\u003e] [-ConnectedDevice] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-TypeData",
+        "Description":  "Get-TypeData [[-TypeName] \u003cstring[]\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-UevAppxPackage",
+        "Description":  "Get-UevAppxPackage [\u003cCommonParameters\u003e] Get-UevAppxPackage -Computer [\u003cCommonParameters\u003e] Get-UevAppxPackage -CurrentComputerUser [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-UevConfiguration",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Get-UevStatus",
+        "Description":  "Get-UevStatus [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-UevTemplate",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Get-UevTemplateProgram",
+        "Description":  "Get-UevTemplateProgram [-ID] \u003cstring\u003e [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-UICulture",
+        "Description":  "Get-UICulture [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-Unique",
+        "Description":  "Get-Unique [-InputObject \u003cpsobject\u003e] [-AsString] [\u003cCommonParameters\u003e] Get-Unique [-InputObject \u003cpsobject\u003e] [-OnType] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-Variable",
+        "Description":  "Get-Variable [[-Name] \u003cstring[]\u003e] [-ValueOnly] [-Include \u003cstring[]\u003e] [-Exclude \u003cstring[]\u003e] [-Scope \u003cstring\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-WheaMemoryPolicy",
+        "Description":  "Get-WheaMemoryPolicy [-ComputerName \u003cstring\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-WIMBootEntry",
+        "Description":  "Get-WIMBootEntry -Path \u003cstring\u003e [-LogPath \u003cstring\u003e] [-ScratchDirectory \u003cstring\u003e] [-LogLevel \u003cLogLevel\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-WinAcceptLanguageFromLanguageListOptOut",
+        "Description":  "Get-WinAcceptLanguageFromLanguageListOptOut [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-WinCultureFromLanguageListOptOut",
+        "Description":  "Get-WinCultureFromLanguageListOptOut [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-WinDefaultInputMethodOverride",
+        "Description":  "Get-WinDefaultInputMethodOverride [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-WindowsCapability",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Get-WindowsDeveloperLicense",
+        "Description":  "Get-WindowsDeveloperLicense [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-WindowsDriver",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Get-WindowsEdition",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Get-WindowsErrorReporting",
+        "Description":  "Get-WindowsErrorReporting [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-WindowsImage",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Get-WindowsImageContent",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Get-WindowsOptionalFeature",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Get-WindowsPackage",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Get-WindowsReservedStorageState",
+        "Description":  "Get-WindowsReservedStorageState [-LogPath \u003cstring\u003e] [-ScratchDirectory \u003cstring\u003e] [-LogLevel \u003cLogLevel\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-WindowsSearchSetting",
+        "Description":  "Get-WindowsSearchSetting [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-WinEvent",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Get-WinHomeLocation",
+        "Description":  "Get-WinHomeLocation [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-WinLanguageBarOption",
+        "Description":  "Get-WinLanguageBarOption [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-WinSystemLocale",
+        "Description":  "Get-WinSystemLocale [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-WinUILanguageOverride",
+        "Description":  "Get-WinUILanguageOverride [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-WinUserLanguageList",
+        "Description":  "Get-WinUserLanguageList [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-WmiObject",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Get-WSManCredSSP",
+        "Description":  "Get-WSManCredSSP [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Get-WSManInstance",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Group-Object",
+        "Description":  "Group-Object [[-Property] \u003cObject[]\u003e] [-NoElement] [-AsHashTable] [-AsString] [-InputObject \u003cpsobject\u003e] [-Culture \u003cstring\u003e] [-CaseSensitive] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Import-Alias",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Import-BcdStore",
+        "Description":  "Import-BcdStore [-Path] \u003cstring\u003e [-NoClean] [-Force] [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Import-BinaryMiLog",
+        "Description":  "Import-BinaryMiLog [-Path] \u003cstring\u003e [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Import-Certificate",
+        "Description":  "Import-Certificate [-FilePath] \u003cstring\u003e [-CertStoreLocation \u003cstring\u003e] [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Import-Clixml",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Import-Counter",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Import-Csv",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Import-LocalizedData",
+        "Description":  "Import-LocalizedData [[-BindingVariable] \u003cstring\u003e] [[-UICulture] \u003cstring\u003e] [-BaseDirectory \u003cstring\u003e] [-FileName \u003cstring\u003e] [-SupportedCommand \u003cstring[]\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Import-Module",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Import-PackageProvider",
+        "Description":  "Import-PackageProvider [-Name] \u003cstring[]\u003e [-RequiredVersion \u003cstring\u003e] [-MinimumVersion \u003cstring\u003e] [-MaximumVersion \u003cstring\u003e] [-Force] [-ForceBootstrap] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Import-PfxCertificate",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Import-PSSession",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Import-StartLayout",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Import-TpmOwnerAuth",
+        "Description":  "Import-TpmOwnerAuth -File \u003cstring\u003e [\u003cCommonParameters\u003e] Import-TpmOwnerAuth [-OwnerAuthorization] \u003cstring\u003e [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Import-UevConfiguration",
+        "Description":  "Import-UevConfiguration [-Path] \u003cstring\u003e [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Initialize-PmemPhysicalDevice",
+        "Description":  "Initialize-PmemPhysicalDevice -DeviceId \u003cstring\u003e [-Force] [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Initialize-Tpm",
+        "Description":  "Initialize-Tpm [-AllowClear] [-AllowPhysicalPresence] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Install-Language",
+        "Description":  "Install-Language [-Language] \u003cstring\u003e [-CopyToSettings] [-ExcludeFeatures] [-AsJob] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Install-Package",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Install-PackageProvider",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Install-ProvisioningPackage",
+        "Description":  "Install-ProvisioningPackage [-PackagePath] \u003cstring\u003e [-ForceInstall] [-QuietInstall] [-LogsDirectoryPath \u003cstring\u003e] [-WprpFile \u003cstring\u003e] [-ConnectedDevice] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Install-TrustedProvisioningCertificate",
+        "Description":  "Install-TrustedProvisioningCertificate [-CertificatePath] \u003cstring\u003e [-ForceInstall] [-LogsDirectoryPath \u003cstring\u003e] [-WprpFile \u003cstring\u003e] [-ConnectedDevice] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Invoke-CimMethod",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Invoke-Command",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Invoke-CommandInDesktopPackage",
+        "Description":  "Invoke-CommandInDesktopPackage [-PackageFamilyName] \u003cstring\u003e [[-AppId] \u003cstring\u003e] [-Command] \u003cstring\u003e [[-Args] \u003cstring\u003e] [-PreventBreakaway] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Invoke-DscResource",
+        "Description":  "Invoke-DscResource [-Name] \u003cstring\u003e [-Method] \u003cstring\u003e -ModuleName \u003cModuleSpecification\u003e -Property \u003chashtable\u003e [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Invoke-Expression",
+        "Description":  "Invoke-Expression [-Command] \u003cstring\u003e [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Invoke-History",
+        "Description":  "Invoke-History [[-Id] \u003cstring\u003e] [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Invoke-Item",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Invoke-LapsPolicyProcessing",
+        "Description":  "Invoke-LapsPolicyProcessing [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Invoke-RestMethod",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Invoke-TroubleshootingPack",
+        "Description":  "Invoke-TroubleshootingPack [-Pack] \u003cDiagPack\u003e [-AnswerFile \u003cstring\u003e] [-Result \u003cstring\u003e] [-Unattended] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Invoke-WebRequest",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Invoke-WmiMethod",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Invoke-WSManAction",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Join-DtcDiagnosticResourceManager",
+        "Description":  "Join-DtcDiagnosticResourceManager [-Transaction] \u003cDtcDiagnosticTransaction\u003e [[-ComputerName] \u003cstring\u003e] [[-Port] \u003cint\u003e] [-Volatile] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Join-Path",
+        "Description":  "Join-Path [-Path] \u003cstring[]\u003e [-ChildPath] \u003cstring\u003e [-Resolve] [-Credential \u003cpscredential\u003e] [-UseTransaction] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Limit-EventLog",
+        "Description":  "Limit-EventLog [-LogName] \u003cstring[]\u003e [-ComputerName \u003cstring[]\u003e] [-RetentionDays \u003cint\u003e] [-OverflowAction \u003cOverflowAction\u003e] [-MaximumSize \u003clong\u003e] [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Measure-Command",
+        "Description":  "Measure-Command [-Expression] \u003cscriptblock\u003e [-InputObject \u003cpsobject\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Measure-Object",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Merge-CIPolicy",
+        "Description":  "Merge-CIPolicy [-OutputFilePath] \u003cstring\u003e [-PolicyPaths] \u003cstring[]\u003e [-Rules \u003cRule[]\u003e] [-AppIdTaggingPolicy] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Mount-AppvClientConnectionGroup",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Mount-AppvClientPackage",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Mount-AppxVolume",
+        "Description":  "Mount-AppxVolume [-Volume] \u003cAppxVolume[]\u003e [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Mount-WindowsImage",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Move-AppxPackage",
+        "Description":  "Move-AppxPackage [-Package] \u003cstring[]\u003e [-Volume] \u003cAppxVolume\u003e [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Move-Item",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Move-ItemProperty",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "New-Alias",
+        "Description":  "New-Alias [-Name] \u003cstring\u003e [-Value] \u003cstring\u003e [-Description \u003cstring\u003e] [-Option \u003cScopedItemOptions\u003e] [-PassThru] [-Scope \u003cstring\u003e] [-Force] [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "New-AppLockerPolicy",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "New-AppvPackageAccelerator",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "New-AppvSequencerPackage",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "New-BcdEntry",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "New-BcdStore",
+        "Description":  "New-BcdStore [-Path] \u003cstring\u003e [-Force] [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "New-CertificateNotificationTask",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "New-CimInstance",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "New-CimSession",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "New-CimSessionOption",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "New-CIPolicy",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "New-CIPolicyRule",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "New-DtcDiagnosticTransaction",
+        "Description":  "New-DtcDiagnosticTransaction [[-Timeout] \u003cint\u003e] [[-IsolationLevel] \u003cIsolationLevel\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "New-Event",
+        "Description":  "New-Event [-SourceIdentifier] \u003cstring\u003e [[-Sender] \u003cpsobject\u003e] [[-EventArguments] \u003cpsobject[]\u003e] [[-MessageData] \u003cpsobject\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "New-EventLog",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "New-FileCatalog",
+        "Description":  "New-FileCatalog [-CatalogFilePath] \u003cstring\u003e [[-Path] \u003cstring[]\u003e] [-CatalogVersion \u003cint\u003e] [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "New-Item",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "New-ItemProperty",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "New-JobTrigger",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "New-LocalGroup",
+        "Description":  "New-LocalGroup [-Name] \u003cstring\u003e [-Description \u003cstring\u003e] [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "New-LocalUser",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "New-Module",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "New-ModuleManifest",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "New-NetIPsecAuthProposal",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "New-NetIPsecMainModeCryptoProposal",
+        "Description":  "New-NetIPsecMainModeCryptoProposal [-Encryption \u003cEncryptionAlgorithm\u003e] [-KeyExchange \u003cDiffieHellmanGroup\u003e] [-Hash \u003cHashAlgorithm\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "New-NetIPsecQuickModeCryptoProposal",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "New-Object",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "New-PmemDedicatedMemory",
+        "Description":  "New-PmemDedicatedMemory -RegionId \u003cuint32[]\u003e [-FriendlyName \u003cstring[]\u003e] [-SizeInBytes \u003cuint64[]\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "New-PmemDisk",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "New-ProvisioningRepro",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "New-PSDrive",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "New-PSRoleCapabilityFile",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "New-PSSession",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "New-PSSessionConfigurationFile",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "New-PSSessionOption",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "New-PSTransportOption",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "New-PSWorkflowExecutionOption",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "New-ScheduledJobOption",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "New-SelfSignedCertificate",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "New-Service",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "New-TimeSpan",
+        "Description":  "New-TimeSpan [[-Start] \u003cdatetime\u003e] [[-End] \u003cdatetime\u003e] [\u003cCommonParameters\u003e] New-TimeSpan [-Days \u003cint\u003e] [-Hours \u003cint\u003e] [-Minutes \u003cint\u003e] [-Seconds \u003cint\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "New-TlsSessionTicketKey",
+        "Description":  "New-TlsSessionTicketKey [-Password] \u003csecurestring\u003e [[-Path] \u003cstring\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "New-Variable",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "New-WebServiceProxy",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "New-WindowsCustomImage",
+        "Description":  "New-WindowsCustomImage -CapturePath \u003cstring\u003e [-ConfigFilePath \u003cstring\u003e] [-CheckIntegrity] [-Verify] [-LogPath \u003cstring\u003e] [-ScratchDirectory \u003cstring\u003e] [-LogLevel \u003cLogLevel\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "New-WindowsImage",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "New-WinEvent",
+        "Description":  "New-WinEvent [-ProviderName] \u003cstring\u003e [-Id] \u003cint\u003e [[-Payload] \u003cObject[]\u003e] [-Version \u003cbyte\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "New-WinUserLanguageList",
+        "Description":  "New-WinUserLanguageList [-Language] \u003cstring\u003e [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "New-WSManInstance",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "New-WSManSessionOption",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Optimize-AppxProvisionedPackages",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Optimize-WindowsImage",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Out-Default",
+        "Description":  "Out-Default [-Transcript] [-InputObject \u003cpsobject\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Out-File",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Out-GridView",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Out-Host",
+        "Description":  "Out-Host [-Paging] [-InputObject \u003cpsobject\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Out-Null",
+        "Description":  "Out-Null [-InputObject \u003cpsobject\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Out-Printer",
+        "Description":  "Out-Printer [[-Name] \u003cstring\u003e] [-InputObject \u003cpsobject\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Out-String",
+        "Description":  "Out-String [-Stream] [-Width \u003cint\u003e] [-InputObject \u003cpsobject\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Pop-Location",
+        "Description":  "Pop-Location [-PassThru] [-StackName \u003cstring\u003e] [-UseTransaction] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Protect-CmsMessage",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Publish-AppvClientPackage",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Publish-DscConfiguration",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Push-Location",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Read-Host",
+        "Description":  "Read-Host [[-Prompt] \u003cObject\u003e] [-AsSecureString] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Receive-DtcDiagnosticTransaction",
+        "Description":  "Receive-DtcDiagnosticTransaction [[-ComputerName] \u003cstring\u003e] [[-Port] \u003cint\u003e] [[-PropagationMethod] \u003cDtcTransactionPropagation\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Receive-Job",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Receive-PSSession",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Register-ArgumentCompleter",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Register-CimIndicationEvent",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Register-EngineEvent",
+        "Description":  "Register-EngineEvent [-SourceIdentifier] \u003cstring\u003e [[-Action] \u003cscriptblock\u003e] [-MessageData \u003cpsobject\u003e] [-SupportEvent] [-Forward] [-MaxTriggerCount \u003cint\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Register-ObjectEvent",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Register-PackageSource",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Register-PSSessionConfiguration",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Register-ScheduledJob",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Register-UevTemplate",
+        "Description":  "Register-UevTemplate [-Path] \u003cstring[]\u003e [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e] Register-UevTemplate -LiteralPath \u003cstring[]\u003e [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Register-WmiEvent",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Remove-AppProvisionedSharedPackageContainer",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Remove-AppSharedPackageContainer",
+        "Description":  "Remove-AppSharedPackageContainer [-Name] \u003cstring\u003e [-ForceApplicationShutdown] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Remove-AppvClientConnectionGroup",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Remove-AppvClientPackage",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Remove-AppvPublishingServer",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Remove-AppxPackage",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Remove-AppxPackageAutoUpdateSettings",
+        "Description":  "Remove-AppxPackageAutoUpdateSettings [-PackageFamilyName] \u003cstring\u003e [-UseSystemPolicySource] [-AllUsers] [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Remove-AppxProvisionedPackage",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Remove-AppxVolume",
+        "Description":  "Remove-AppxVolume [-Volume] \u003cAppxVolume[]\u003e [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Remove-BcdElement",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Remove-BcdEntry",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Remove-BitsTransfer",
+        "Description":  "Remove-BitsTransfer [-BitsJob] \u003cBitsJob[]\u003e [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Remove-CertificateEnrollmentPolicyServer",
+        "Description":  "Remove-CertificateEnrollmentPolicyServer [-Url] \u003curi\u003e -context \u003cContext\u003e [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Remove-CertificateNotificationTask",
+        "Description":  "Remove-CertificateNotificationTask [-Name] \u003cstring\u003e [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Remove-CimInstance",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Remove-CimSession",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Remove-CIPolicyRule",
+        "Description":  "Remove-CIPolicyRule [-Id] \u003cstring\u003e -FilePath \u003cstring\u003e [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Remove-Computer",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Remove-Event",
+        "Description":  "Remove-Event [-SourceIdentifier] \u003cstring\u003e [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e] Remove-Event [-EventIdentifier] \u003cint\u003e [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Remove-EventLog",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Remove-Item",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Remove-ItemProperty",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Remove-Job",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Remove-JobTrigger",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Remove-LocalGroup",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Remove-LocalGroupMember",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Remove-LocalUser",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Remove-Module",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Remove-OsConfigurationDocument",
+        "Description":  "Remove-OsConfigurationDocument [-Id] \u003cstring\u003e [[-SourceId] \u003cstring\u003e] [[-FriendlyName] \u003cstring\u003e] [-Wait] [[-TimeoutInSeconds] \u003cint\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Remove-OSConfigurationScenarioDefinition",
+        "Description":  "Remove-OsConfigurationScenarioDefinition [-Name] \u003cstring\u003e [-Version] \u003cstring\u003e [-SchemaVersion] \u003cstring\u003e [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Remove-PmemDedicatedMemory",
+        "Description":  "Remove-PmemDedicatedMemory -DeviceNumber \u003cuint32\u003e [-Force] [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Remove-PmemDisk",
+        "Description":  "Remove-PmemDisk -DiskNumber \u003cuint32\u003e [-Force] [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e] Remove-PmemDisk -Simulated [-Force] [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Remove-PSBreakpoint",
+        "Description":  "Remove-PSBreakpoint [-Breakpoint] \u003cBreakpoint[]\u003e [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e] Remove-PSBreakpoint [-Id] \u003cint[]\u003e [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Remove-PSDrive",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Remove-PSReadLineKeyHandler",
+        "Description":  "Remove-PSReadLineKeyHandler [-Chord] \u003cstring[]\u003e [-ViMode \u003cViMode\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Remove-PSSession",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Remove-PSSnapin",
+        "Description":  "Remove-PSSnapin [-Name] \u003cstring[]\u003e [-PassThru] [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Remove-TypeData",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Remove-Variable",
+        "Description":  "Remove-Variable [-Name] \u003cstring[]\u003e [-Include \u003cstring[]\u003e] [-Exclude \u003cstring[]\u003e] [-Force] [-Scope \u003cstring\u003e] [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Remove-WindowsCapability",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Remove-WindowsDriver",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Remove-WindowsImage",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Remove-WindowsPackage",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Remove-WmiObject",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Remove-WSManInstance",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Rename-Computer",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Rename-Item",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Rename-ItemProperty",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Rename-LocalGroup",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Rename-LocalUser",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Repair-AppvClientConnectionGroup",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Repair-AppvClientPackage",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Repair-UevTemplateIndex",
+        "Description":  "Repair-UevTemplateIndex [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Repair-WindowsImage",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Reset-AppSharedPackageContainer",
+        "Description":  "Reset-AppSharedPackageContainer [-Name] \u003cstring\u003e [-Force] [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Reset-AppxPackage",
+        "Description":  "Reset-AppxPackage [-Package] \u003cstring\u003e [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Reset-ComputerMachinePassword",
+        "Description":  "Reset-ComputerMachinePassword [-Server \u003cstring\u003e] [-Credential \u003cpscredential\u003e] [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Reset-LapsPassword",
+        "Description":  "Reset-LapsPassword [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Resolve-DnsName",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Resolve-Path",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Restart-Computer",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Restart-Service",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Restore-Computer",
+        "Description":  "Restore-Computer [-RestorePoint] \u003cint\u003e [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Restore-UevBackup",
+        "Description":  "Restore-UevBackup [-ComputerName] \u003cstring\u003e [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Restore-UevUserSetting",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Resume-BitsTransfer",
+        "Description":  "Resume-BitsTransfer [-BitsJob] \u003cBitsJob[]\u003e [-Asynchronous] [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Resume-Job",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Resume-ProvisioningSession",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Resume-ReFSDedupSchedule",
+        "Description":  "Resume-ReFSDedupSchedule [-Volume] \u003cstring\u003e [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Resume-Service",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Save-Help",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Save-OsImage",
+        "Description":  "Save-OsImage -ImagePath \u003cstring\u003e -CapturePath \u003cstring\u003e [-LogPath \u003cstring\u003e] [-ScratchDirectory \u003cstring\u003e] [-LogLevel \u003cLogLevel\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Save-Package",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Save-SoftwareInventory",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Save-WindowsImage",
+        "Description":  "Save-WindowsImage -Path \u003cstring\u003e [-CheckIntegrity] [-Append] [-SupportEa] [-LogPath \u003cstring\u003e] [-ScratchDirectory \u003cstring\u003e] [-LogLevel \u003cLogLevel\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Select-Object",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Select-String",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Select-Xml",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Send-AppvClientReport",
+        "Description":  "Send-AppvClientReport [[-URL] \u003cstring\u003e] [-NetworkCostAware] [-DeleteOnSuccess] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Send-DtcDiagnosticTransaction",
+        "Description":  "Send-DtcDiagnosticTransaction [-Transaction] \u003cDtcDiagnosticTransaction\u003e [[-ComputerName] \u003cstring\u003e] [[-Port] \u003cint\u003e] [[-PropagationMethod] \u003cDtcTransactionPropagation\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Send-MailMessage",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Set-Acl",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Set-Alias",
+        "Description":  "Set-Alias [-Name] \u003cstring\u003e [-Value] \u003cstring\u003e [-Description \u003cstring\u003e] [-Option \u003cScopedItemOptions\u003e] [-PassThru] [-Scope \u003cstring\u003e] [-Force] [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Set-AppBackgroundTaskResourcePolicy",
+        "Description":  "Set-AppBackgroundTaskResourcePolicy -Mode \u003cstring\u003e [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Set-AppLockerPolicy",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Set-AppvClientConfiguration",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Set-AppvClientMode",
+        "Description":  "Set-AppvClientMode -Normal [\u003cCommonParameters\u003e] Set-AppvClientMode -Uninstall [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Set-AppvClientPackage",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Set-AppvPublishingServer",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Set-AppxDefaultVolume",
+        "Description":  "Set-AppxDefaultVolume [-Volume] \u003cAppxVolume\u003e [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Set-AppxPackageAutoUpdateSettings",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Set-AppXProvisionedDataFile",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Set-AuthenticodeSignature",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Set-BcdBootDefault",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Set-BcdBootDisplayOrder",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Set-BcdBootSequence",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Set-BcdBootTimeout",
+        "Description":  "Set-BcdBootTimeout [-Value] \u003clong\u003e [[-Store] \u003cBcdStoreInfo\u003e] [-Force] [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Set-BcdBootToolsDisplayOrder",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Set-BcdDebugSettings",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Set-BcdElement",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Set-BcdHypervisorSettings",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Set-BitsTransfer",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Set-CertificateAutoEnrollmentPolicy",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Set-CimInstance",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Set-CIPolicyIdInfo",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Set-CIPolicySetting",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Set-CIPolicyVersion",
+        "Description":  "Set-CIPolicyVersion -FilePath \u003cstring\u003e -Version \u003cstring\u003e [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Set-Clipboard",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Set-Content",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Set-Culture",
+        "Description":  "Set-Culture [-CultureInfo] \u003ccultureinfo\u003e [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Set-Date",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Set-DscLocalConfigurationManager",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Set-ExecutionPolicy",
+        "Description":  "Set-ExecutionPolicy [-ExecutionPolicy] \u003cExecutionPolicy\u003e [[-Scope] \u003cExecutionPolicyScope\u003e] [-Force] [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Set-HVCIOptions",
+        "Description":  "Set-HVCIOptions [-FilePath] \u003cstring\u003e [-Enabled] [-Strict] [-DebugMode] [-DisableAllowed] [\u003cCommonParameters\u003e] Set-HVCIOptions [-FilePath] \u003cstring\u003e [-None] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Set-Item",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Set-ItemProperty",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Set-JobTrigger",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Set-KdsConfiguration",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Set-LapsADAuditing",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Set-LapsADComputerSelfPermission",
+        "Description":  "Set-LapsADComputerSelfPermission -Identity \u003cstring[]\u003e [-Domain \u003cstring\u003e] [-DomainController \u003cstring\u003e] [-Credential \u003cpscredential\u003e] [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Set-LapsADPasswordExpirationTime",
+        "Description":  "Set-LapsADPasswordExpirationTime -Identity \u003cstring[]\u003e [-Credential \u003cpscredential\u003e] [-WhenEffective \u003cdatetime\u003e] [-Domain \u003cstring\u003e] [-DomainController \u003cstring\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Set-LapsADReadPasswordPermission",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Set-LapsADResetPasswordPermission",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Set-LocalGroup",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Set-LocalUser",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Set-Location",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Set-NonRemovableAppsPolicy",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Set-OsConfigurationDocument",
+        "Description":  "Set-OsConfigurationDocument [-Content] \u003cstring\u003e [[-SourceId] \u003cstring\u003e] [[-FriendlyName] \u003cstring\u003e] [-Wait] [[-TimeoutInSeconds] \u003cint\u003e] [-Update] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Set-OsConfigurationProperty",
+        "Description":  "Set-OsConfigurationProperty [-Name] \u003cstring\u003e [-Value] \u003cstring\u003e [[-SourceId] \u003cstring\u003e] [[-Id] \u003cstring\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Set-OSConfigurationScenarioDefinition",
+        "Description":  "Set-OsConfigurationScenarioDefinition [-Content] \u003cstring\u003e [[-SourceId] \u003cstring\u003e] [[-FriendlyName] \u003cstring\u003e] [-Force] [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Set-PackageSource",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Set-ProcessMitigation",
+        "Description":  "Used to turn on and off various process mitigation settings. Can also apply (Or Validate) an XML file to apply settings for many processes at once."
+    },
+    {
+        "Name":  "Set-PSBreakpoint",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Set-PSDebug",
+        "Description":  "Set-PSDebug [-Trace \u003cint\u003e] [-Step] [-Strict] [\u003cCommonParameters\u003e] Set-PSDebug [-Off] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Set-PSReadLineKeyHandler",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Set-PSReadLineOption",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Set-PSSessionConfiguration",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Set-ReFSDedupSchedule",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Set-ReFSDedupScrubSchedule",
+        "Description":  "Set-ReFSDedupScrubSchedule [-Volume] \u003cstring\u003e -Start \u003cdatetime\u003e -Days \u003cDaysOfWeek\u003e -WeeksInterval \u003cuint16\u003e [-DedupDataOnly \u003cbool\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Set-RuleOption",
+        "Description":  "Set-RuleOption [-FilePath] \u003cstring\u003e [-Option] \u003cint\u003e [-Delete] [\u003cCommonParameters\u003e] Set-RuleOption -Help [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Set-ScheduledJob",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Set-ScheduledJobOption",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Set-SecureBootUEFI",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Set-Service",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Set-StrictMode",
+        "Description":  "Set-StrictMode -Version \u003cversion\u003e [\u003cCommonParameters\u003e] Set-StrictMode -Off [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Set-SystemPreferredUILanguage",
+        "Description":  "Set-SystemPreferredUILanguage [-Language] \u003cstring\u003e [-PassThru] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Set-TimeZone",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Set-TpmOwnerAuth",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Set-TraceSource",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Set-UevConfiguration",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Set-UevTemplateProfile",
+        "Description":  "Set-UevTemplateProfile -ID \u003cstring\u003e -Profile \u003cstring\u003e [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Set-Variable",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Set-WheaMemoryPolicy",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Set-WinAcceptLanguageFromLanguageListOptOut",
+        "Description":  "Set-WinAcceptLanguageFromLanguageListOptOut [-OptOut] \u003cbool\u003e [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Set-WinCultureFromLanguageListOptOut",
+        "Description":  "Set-WinCultureFromLanguageListOptOut [-OptOut] \u003cbool\u003e [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Set-WinDefaultInputMethodOverride",
+        "Description":  "Set-WinDefaultInputMethodOverride [[-InputTip] \u003cstring\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Set-WindowsEdition",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Set-WindowsProductKey",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Set-WindowsReservedStorageState",
+        "Description":  "Set-WindowsReservedStorageState -State \u003cReservedStorageState\u003e [-LogPath \u003cstring\u003e] [-ScratchDirectory \u003cstring\u003e] [-LogLevel \u003cLogLevel\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Set-WindowsSearchSetting",
+        "Description":  "Set-WindowsSearchSetting [-EnableWebResultsSetting \u003cbool\u003e] [-EnableMeteredWebResultsSetting \u003cbool\u003e] [-SearchExperienceSetting \u003cstring\u003e] [-SafeSearchSetting \u003cstring\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Set-WinHomeLocation",
+        "Description":  "Set-WinHomeLocation [-GeoId] \u003cint\u003e [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Set-WinLanguageBarOption",
+        "Description":  "Set-WinLanguageBarOption [-UseLegacySwitchMode] [-UseLegacyLanguageBar] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Set-WinSystemLocale",
+        "Description":  "Set-WinSystemLocale [-SystemLocale] \u003ccultureinfo\u003e [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Set-WinUILanguageOverride",
+        "Description":  "Set-WinUILanguageOverride [[-Language] \u003ccultureinfo\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Set-WinUserLanguageList",
+        "Description":  "Set-WinUserLanguageList [-LanguageList] \u003cList[WinUserLanguage]\u003e [-Force] [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Set-WmiInstance",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Set-WSManInstance",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Set-WSManQuickConfig",
+        "Description":  "Set-WSManQuickConfig [-UseSSL] [-Force] [-SkipNetworkProfileCheck] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Show-Command",
+        "Description":  "Show-Command [[-Name] \u003cstring\u003e] [-Height \u003cdouble\u003e] [-Width \u003cdouble\u003e] [-NoCommonParameter] [-ErrorPopup] [-PassThru] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Show-ControlPanelItem",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Show-EventLog",
+        "Description":  "Show-EventLog [[-ComputerName] \u003cstring\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Show-WindowsDeveloperLicenseRegistration",
+        "Description":  "Show-WindowsDeveloperLicenseRegistration [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Sort-Object",
+        "Description":  "Sort-Object [[-Property] \u003cObject[]\u003e] [-Descending] [-Unique] [-InputObject \u003cpsobject\u003e] [-Culture \u003cstring\u003e] [-CaseSensitive] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Split-Path",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Split-WindowsImage",
+        "Description":  "Split-WindowsImage -ImagePath \u003cstring\u003e -SplitImagePath \u003cstring\u003e -FileSize \u003cuint64\u003e [-CheckIntegrity] [-LogPath \u003cstring\u003e] [-ScratchDirectory \u003cstring\u003e] [-LogLevel \u003cLogLevel\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Start-BitsTransfer",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Start-DscConfiguration",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Start-DtcDiagnosticResourceManager",
+        "Description":  "Start-DtcDiagnosticResourceManager [[-Port] \u003cint\u003e] [[-Name] \u003cstring\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Start-Job",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Start-OSUninstall",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Start-Process",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Start-ReFSDedupJob",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Start-Service",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Start-Sleep",
+        "Description":  "Start-Sleep [-Seconds] \u003cint\u003e [\u003cCommonParameters\u003e] Start-Sleep -Milliseconds \u003cint\u003e [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Start-Transaction",
+        "Description":  "Start-Transaction [-Timeout \u003cint\u003e] [-Independent] [-RollbackPreference \u003cRollbackSeverity\u003e] [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Start-Transcript",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Stop-AppvClientConnectionGroup",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Stop-AppvClientPackage",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Stop-Computer",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Stop-DtcDiagnosticResourceManager",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Stop-Job",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Stop-Process",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Stop-ReFSDedupJob",
+        "Description":  "Stop-ReFSDedupJob [-Volume] \u003cstring\u003e [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Stop-Service",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Stop-Transcript",
+        "Description":  "Stop-Transcript [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Suspend-BitsTransfer",
+        "Description":  "Suspend-BitsTransfer [-BitsJob] \u003cBitsJob[]\u003e [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Suspend-Job",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Suspend-ReFSDedupSchedule",
+        "Description":  "Suspend-ReFSDedupSchedule [-Volume] \u003cstring\u003e [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Suspend-Service",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Switch-Certificate",
+        "Description":  "Switch-Certificate [-OldCert] \u003cCertificate\u003e [-NewCert] \u003cCertificate\u003e [-NotifyOnly] [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Sync-AppvPublishingServer",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Tee-Object",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Test-AppLockerPolicy",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Test-Certificate",
+        "Description":  "Test-Certificate [-Cert] \u003cCertificate\u003e [-Policy \u003cTestCertificatePolicy\u003e] [-User] [-EKU \u003cstring[]\u003e] [-DNSName \u003cstring\u003e] [-AllowUntrustedRoot] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Test-ComputerSecureChannel",
+        "Description":  "Test-ComputerSecureChannel [-Repair] [-Server \u003cstring\u003e] [-Credential \u003cpscredential\u003e] [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Test-Connection",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Test-DscConfiguration",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Test-FileCatalog",
+        "Description":  "Test-FileCatalog [-CatalogFilePath] \u003cstring\u003e [[-Path] \u003cstring[]\u003e] [-Detailed] [-FilesToSkip \u003cstring[]\u003e] [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Test-KdsRootKey",
+        "Description":  "Test-KdsRootKey [-KeyId] \u003cguid\u003e [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Test-ModuleManifest",
+        "Description":  "Test-ModuleManifest [-Path] \u003cstring\u003e [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Test-Path",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Test-PSSessionConfigurationFile",
+        "Description":  "Test-PSSessionConfigurationFile [-Path] \u003cstring\u003e [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Test-UevTemplate",
+        "Description":  "Test-UevTemplate [-Path] \u003cstring[]\u003e [\u003cCommonParameters\u003e] Test-UevTemplate -LiteralPath \u003cstring[]\u003e [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Test-WSMan",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Trace-Command",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Unblock-File",
+        "Description":  "Unblock-File [-Path] \u003cstring[]\u003e [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e] Unblock-File -LiteralPath \u003cstring[]\u003e [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Unblock-Tpm",
+        "Description":  "Unblock-Tpm [[-OwnerAuthorization] \u003cstring\u003e] [\u003cCommonParameters\u003e] Unblock-Tpm -File \u003cstring\u003e [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Undo-DtcDiagnosticTransaction",
+        "Description":  "Undo-DtcDiagnosticTransaction [-Transaction] \u003cDtcDiagnosticTransaction\u003e [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Undo-Transaction",
+        "Description":  "Undo-Transaction [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Uninstall-Language",
+        "Description":  "Uninstall-Language [-Language] \u003cstring\u003e [-PassThru] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Uninstall-Package",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Uninstall-ProvisioningPackage",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Uninstall-TrustedProvisioningCertificate",
+        "Description":  "Uninstall-TrustedProvisioningCertificate [-Thumbprint] \u003cstring\u003e [-LogsDirectoryPath \u003cstring\u003e] [-WprpFile \u003cstring\u003e] [-ConnectedDevice] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Unprotect-CmsMessage",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Unpublish-AppvClientPackage",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Unregister-Event",
+        "Description":  "Unregister-Event [-SourceIdentifier] \u003cstring\u003e [-Force] [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e] Unregister-Event [-SubscriptionId] \u003cint\u003e [-Force] [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Unregister-PackageSource",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Unregister-PSSessionConfiguration",
+        "Description":  "Unregister-PSSessionConfiguration [-Name] \u003cstring\u003e [-Force] [-NoServiceRestart] [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Unregister-ScheduledJob",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Unregister-UevTemplate",
+        "Description":  "Unregister-UevTemplate [-ID] \u003cstring\u003e [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e] Unregister-UevTemplate -All [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Unregister-WindowsDeveloperLicense",
+        "Description":  "Unregister-WindowsDeveloperLicense [-Force] [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Update-AppvSequencerPackage",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Update-FormatData",
+        "Description":  "Update-FormatData [[-AppendPath] \u003cstring[]\u003e] [-PrependPath \u003cstring[]\u003e] [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Update-Help",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Update-LapsADSchema",
+        "Description":  "Update-LapsADSchema [-Credential \u003cpscredential\u003e] [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Update-List",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Update-TypeData",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Update-UevTemplate",
+        "Description":  "Update-UevTemplate [-Path] \u003cstring[]\u003e [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e] Update-UevTemplate -LiteralPath \u003cstring[]\u003e [-WhatIf] [-Confirm] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Update-WIMBootEntry",
+        "Description":  "Update-WIMBootEntry -Path \u003cstring\u003e -ImagePath \u003cstring\u003e -DataSourceID \u003clong\u003e [-LogPath \u003cstring\u003e] [-ScratchDirectory \u003cstring\u003e] [-LogLevel \u003cLogLevel\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Use-Transaction",
+        "Description":  "Use-Transaction [-TransactedScript] \u003cscriptblock\u003e [-UseTransaction] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Use-WindowsUnattend",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Wait-Debugger",
+        "Description":  "Wait-Debugger [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Wait-Event",
+        "Description":  "Wait-Event [[-SourceIdentifier] \u003cstring\u003e] [-Timeout \u003cint\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Wait-Job",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Wait-Process",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Where-Object",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Write-Debug",
+        "Description":  "Write-Debug [-Message] \u003cstring\u003e [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Write-Error",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Write-EventLog",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Write-Host",
+        "Description":  "Write-Host [[-Object] \u003cObject\u003e] [-NoNewline] [-Separator \u003cObject\u003e] [-ForegroundColor \u003cConsoleColor\u003e] [-BackgroundColor \u003cConsoleColor\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Write-Information",
+        "Description":  "Write-Information [-MessageData] \u003cObject\u003e [[-Tags] \u003cstring[]\u003e] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Write-Output",
+        "Description":  "Write-Output [-InputObject] \u003cpsobject[]\u003e [-NoEnumerate] [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Write-Progress",
+        "Description":  "PowerShell cmdlet"
+    },
+    {
+        "Name":  "Write-Verbose",
+        "Description":  "Write-Verbose [-Message] \u003cstring\u003e [\u003cCommonParameters\u003e]"
+    },
+    {
+        "Name":  "Write-Warning",
+        "Description":  "Write-Warning [-Message] \u003cstring\u003e [\u003cCommonParameters\u003e]"
+    }
+]

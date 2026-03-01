@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Wix xmlns="http://schemas.microsoft.com/wix/2006/wi"
+     xmlns:util="http://schemas.microsoft.com/wix/UtilExtension">
+
+  <Product Id="*" Name="WinMan" Language="1033" Version="1.0.0.0" Manufacturer="YourName" UpgradeCode="c2f3e4d5-6789-4abc-9012-3456789abcd0">
+    <Package InstallerVersion="500" Compressed="yes" InstallScope="perMachine" />
+
+    <!-- Handle upgrades properly -->
+    <MajorUpgrade DowngradeErrorMessage="A newer version of [ProductName] is already installed." />
+
+    <!-- Media template for packaging -->
+    <MediaTemplate EmbedCab="yes" />
+
+    <!-- Directory structure -->
+    <Directory Id="TARGETDIR" Name="SourceDir">
+      <Directory Id="ProgramFilesFolder">
+        <Directory Id="INSTALLFOLDER" Name="WinMan">
+          <Directory Id="DataFolder" Name="data" />
+        </Directory>
+      </Directory>
+    </Directory>
+
+    <!-- Executable -->
+    <DirectoryRef Id="INSTALLFOLDER">
+      <Component Id="WinManExe" Guid="b1234567-89ab-4cde-9012-abcdef123456">
+        <File Id="WinManExeFile" Source="target\release\winman.exe" KeyPath="yes" />
+      </Component>
+    </DirectoryRef>
+
+    <!-- commands.json -->
+    <DirectoryRef Id="DataFolder">
+      <Component Id="CommandsJson" Guid="c2345678-9abc-4def-0123-abcdef234567">
+        <File Id="CommandsJsonFile" Source="data\commands.json" KeyPath="yes" />
+      </Component>
+    </DirectoryRef>
+
+    <!-- Add INSTALLFOLDER to system PATH -->
+    <Component Id="EnvironmentPath" Guid="d3456789-abcd-4ef0-1234-abcdef345678" Directory="INSTALLFOLDER">
+      <!-- Create a registry key as the KeyPath for this component -->
+      <RegistryKey Root="HKLM" Key="Software\WinMan">
+        <RegistryValue Type="string" Name="InstallPath" Value="[INSTALLFOLDER]" KeyPath="yes" />
+      </RegistryKey>
+
+      <!-- Add to PATH - using Environment element from WiX (not util:Environment) -->
+      <Environment Id="WinManPath"
+                   Name="PATH"
+                   Value="[INSTALLFOLDER]"
+                   Action="set"
+                   Part="last"
+                   System="yes"
+                   Permanent="no" />
+    </Component>
+
+    <!-- Ensure data folder is created -->
+    <Component Id="DataFolderComp" Guid="e4567890-bcde-4f01-2345-abcdef456789" Directory="DataFolder">
+      <CreateFolder />
+      <RegistryKey Root="HKLM" Key="Software\WinMan">
+        <RegistryValue Type="string" Name="DataPath" Value="[DataFolder]" KeyPath="yes" />
+      </RegistryKey>
+    </Component>
+
+    <!-- Features -->
+    <Feature Id="MainFeature" Title="WinMan" Level="1">
+      <ComponentRef Id="WinManExe" />
+      <ComponentRef Id="CommandsJson" />
+      <ComponentRef Id="EnvironmentPath" />
+      <ComponentRef Id="DataFolderComp" />
+    </Feature>
+
+  </Product>
+</Wix>

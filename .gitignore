@@ -1,0 +1,38 @@
+# Rust build artifacts
+/target/
+Cargo.lock
+
+# MSI/WiX build artifacts
+*.msi
+*.wixobj
+*.wixpdb
+*.msix
+*.appx
+/msix_package/
+
+# Installation logs
+install_log.txt
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Windows files
+Thumbs.db
+Desktop.ini
+
+# Backup files
+*.bak
+*.tmp
+*.log
+
+# Debug files
+*.pdb
+
+# Don't ignore the data folder structure, but ignore any generated content
+# Keep commands.json template in repo
+# data/*.json
