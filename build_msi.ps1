@@ -15,16 +15,16 @@ if ($Clean)
 {
     Write-Host "[Clean] Removing previous build artifacts..." -ForegroundColor Yellow
     if (Test-Path "target")
-    { Remove-Item -Recurse -Force "target" 
+    { Remove-Item -Recurse -Force "target"
     }
     if (Test-Path "*.msi")
-    { Remove-Item -Force "*.msi" 
+    { Remove-Item -Force "*.msi"
     }
     if (Test-Path "*.wixobj")
-    { Remove-Item -Force "*.wixobj" 
+    { Remove-Item -Force "*.wixobj"
     }
     if (Test-Path "*.wixpdb")
-    { Remove-Item -Force "*.wixpdb" 
+    { Remove-Item -Force "*.wixpdb"
     }
     Write-Host "  ✓ Clean complete" -ForegroundColor Green
     Write-Host ""
