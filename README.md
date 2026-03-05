@@ -3,6 +3,9 @@
    ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 A Windows manual page like linux's `man` command. Built with Rust.
 
+![WindowsTerminal_cHm3EBWWBB](https://github.com/user-attachments/assets/3f1c36bf-8779-4711-a5b7-335886ddefdd)
+
+
 ## Features
 
 - PowerShell command management
